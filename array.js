@@ -169,17 +169,35 @@
 
 // random bussiness name generator
 
-let firstWords = ["Tech", "Code", "Web", "App", "Data"];
-let secondWords = ["Solutions", "Labs", "Works", "Studios", "Systems"];
+// let firstWords = ["Tech", "Code", "Web", "App", "Data"];
+// let secondWords = ["Solutions", "Labs", "Works", "Studios", "Systems"];
 
-for (let i = 0; i<=5;i++)
-let random1 = Math.floor(Math.random() * firstWords.length);
-let random2 = Math.floor(Math.random() * secondWords.length);
-let businessname = firstWords[random1] + secondWords[random2];
-console.log(businessname);
-
-
-
+// for (let i = 0; i < 5; i++) {
+//     let random1 = Math.floor(Math.random() * firstWords.length);
+//     let random2 = Math.floor(Math.random() * secondWords.length);
+//     let businessname = firstWords[random1] + secondWords[random2];
+//     console.log(businessname);
+// }
 
 
+// function
+
+function welcome(name){
+    console.log("Welcome " + name);
+}
+welcome("Aanad");
+
+//syntax of function
+
+// function functionName(parameters){
+//     //code to be executed
+// }   
+// functionName(arguments)
+
+
+function add(a,b){
+    console.log(a+b);
+    
+}
+add(5, 10);
 
