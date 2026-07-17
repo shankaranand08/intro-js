@@ -195,9 +195,27 @@ welcome("Aanad");
 // functionName(arguments)
 
 
-function add(a,b){
-    console.log(a+b);
+// function add(a,b){
+//     console.log(a+b);
     
-}
-add(5, 10);
+// }
+// add(5, 10);
+// add(20, 30);
+// add(1, 2);
 
+// function sum(c=12,d){
+//     console.log(c+d); 
+// }
+// sum(5, 10);
+// sum(20, 30);
+// sum(1, 2);
+
+//random business name generator using functions
+
+function random(firstWords, secondWords) {
+    let random1 = Math.floor(Math.random() * firstWords.length);
+    let random2 = Math.floor(Math.random() * secondWords.length);
+    let businessname = firstWords[random1] + secondWords[random2];
+    console.log(businessname);
+}
+random(["Tech", "Code", "Web", "App", "Data"], ["Solutions", "Labs", "Works", "Studios", "Systems"]);
