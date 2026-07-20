@@ -182,10 +182,10 @@
 
 // function
 
-function welcome(name){
-    console.log("Welcome " + name);
-}
-welcome("Aanad");
+// function welcome(name){
+//     console.log("Welcome " + name);
+// }
+// welcome("Aanad");
 
 //syntax of function
 
@@ -212,10 +212,10 @@ welcome("Aanad");
 
 //random business name generator using functions
 
-function random(firstWords, secondWords) {
-    let random1 = Math.floor(Math.random() * firstWords.length);
-    let random2 = Math.floor(Math.random() * secondWords.length);
-    let businessname = firstWords[random1] + secondWords[random2];
-    console.log(businessname);
-}
-random(["Tech", "Code", "Web", "App", "Data"], ["Solutions", "Labs", "Works", "Studios", "Systems"]);
+// function random(firstWords, secondWords) {
+//     let random1 = Math.floor(Math.random() * firstWords.length);
+//     let random2 = Math.floor(Math.random() * secondWords.length);
+//     let businessname = firstWords[random1] + secondWords[random2];
+//     console.log(businessname);
+// }
+// random(["Tech", "Code", "Web", "App", "Data"], ["Solutions", "Labs", "Works", "Studios", "Systems"]);
